@@ -1,0 +1,16 @@
+body {
+font-family: Arial;
+background: #f5f5f5;
+padding: 30px;
+}
+
+textarea {
+width: 400px;
+height: 150px;
+}
+
+button {
+padding: 10px;
+background: orange;
+border: none;
+}

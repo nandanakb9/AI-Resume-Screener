@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+</head>
+<body>
+
+<h2>Results</h2>
+
+<table border="1">
+<tr>
+<th>Resume</th>
+<th>Score</th>
+<th>Status</th>
+</tr>
+
+{% for name, score, status in results %}
+<tr>
+<td>{{name}}</td>
+<td>{{ "%.2f"|format(score) }}%</td>
+<td>{{status}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<h2>Graph</h2>
+<img src="/static/graph.png">
+
+</body>
+</html>
